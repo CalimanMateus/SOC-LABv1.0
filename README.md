@@ -8,6 +8,21 @@
 
 O projeto simula um pipeline completo de detecção e resposta integrando **SIEM**, **IDS** e **SOAR** em ambiente controlado.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Wazuh-4.14.5-005571?style=for-the-badge&logo=wazuh&logoColor=white">
+  <img src="https://img.shields.io/badge/TheHive-5-FFD700?style=for-the-badge&logo=thehive&logoColor=black">
+  <img src="https://img.shields.io/badge/Suricata-7-2C3E50?style=for-the-badge&logo=suricata&logoColor=white">
+  <img src="https://img.shields.io/badge/pfSense-CE-212121?style=for-the-badge&logo=pfsense&logoColor=white">
+  <img src="https://img.shields.io/badge/OpenSearch-2-005EB8?style=for-the-badge&logo=opensearch&logoColor=white">
+  <img src="https://img.shields.io/badge/Ubuntu-24.04-E95420?style=for-the-badge&logo=ubuntu&logoColor=white">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Zabbix-7-FF0000?style=for-the-badge&logo=zabbix&logoColor=white">
+  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white">
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white">
+</p>
+
 ---
 
 ## 🔄 Detection Pipeline
