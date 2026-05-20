@@ -1,0 +1,19 @@
+pfSense Firewall Rules
+=======================
+
+WAN Interface (em0) - FIREWALL_IP/24
+
+Pass Rules:
+  1. Protocol: UDP
+     Source: WAN_NETWORK
+     Destination: SOC_SERVER_IP port 514
+     Description: Syslog forwarding to Wazuh
+
+Default Rules:
+  - Block all inbound (except explicitly permitted)
+  - Allow all outbound
+
+Advanced:
+  - Block RFC1918 on WAN: DISABLED (lab network is 192.168.0.0/24)
+  - Hardware offloading: DISABLED (prevents Suricata checksum false positives)
+  - SSH + WebGUI: Liberated on WAN for lab access

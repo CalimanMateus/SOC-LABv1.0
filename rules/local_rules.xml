@@ -1,0 +1,37 @@
+<group name="local,custom,">
+  <!--
+    Custom rule: SSH Brute Force Detection
+    Detects 8+ failed SSH login attempts from same source IP within 120 seconds
+    Based on Wazuh rule 5710 (SSH authentication failure)
+    Fires at level 12 (CRITICAL)
+  -->
+  <rule id="40112" level="12" frequency="8" timeframe="120">
+    <if_sid>5710</if_sid>
+    <same_source_ip />
+    <description>SSH_Brute_Force - Multiple invalid user attempts detected from same source</description>
+  </rule>
+
+  <!--
+    Noise reduction rules (level 0 overrides)
+    These suppress low-value alerts to reduce dashboard noise
+  -->
+  <rule id="100002" level="0">
+    <if_sid>5502</if_sid>
+    <description>Override: PAM session closed silenciado (reduz noise)</description>
+  </rule>
+
+  <rule id="100003" level="3">
+    <if_sid>5501</if_sid>
+    <description>PAM: Login session opened</description>
+  </rule>
+
+  <rule id="100004" level="3">
+    <if_sid>5402</if_sid>
+    <description>sudo to root mantido nivel 3</description>
+  </rule>
+
+  <rule id="100005" level="3">
+    <if_sid>5715</if_sid>
+    <description>SSH auth success mantido nivel 3</description>
+  </rule>
+</group>

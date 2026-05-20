@@ -1,0 +1,5 @@
+# Suricata Alerts Sample
+# Source: pfSense /var/log/suricata/suricata_em046213/alerts.log
+
+05/20/2026-14:30:15.123456  [**] [1:2200073:1] SURICATA IPv4 invalid checksum [**] [Classification: Protocol-Command-Decode] [Priority: 3] {UDP} 192.168.0.184:12345 -> 192.168.0.117:54321
+05/20/2026-14:30:15.234567  [**] [1:2200075:1] SURICATA UDPv4 invalid checksum [**] [Classification: Protocol-Command-Decode] [Priority: 3] {UDP} 192.168.0.184:12346 -> 192.168.0.117:54322

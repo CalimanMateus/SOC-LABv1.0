@@ -1,0 +1,47 @@
+{
+  "timestamp": "2026-05-20T14:42:10.637+0000",
+  "rule": {
+    "level": 10,
+    "description": "sshd: brute force trying to get access to the system. Non existent user.",
+    "id": "5712",
+    "mitre": {
+      "id": ["T1110"],
+      "tactic": ["Credential Access"],
+      "technique": ["Brute Force"]
+    },
+    "frequency": 8,
+    "firedtimes": 1,
+    "mail": false,
+    "groups": ["syslog", "sshd", "authentication_failures"],
+    "gdpr": ["IV_35.7.d", "IV_32.2"],
+    "hipaa": ["164.312.b"],
+    "nist_800_53": ["SI.4", "AU.14", "AC.7"],
+    "pci_dss": ["11.4", "10.2.4", "10.2.5"],
+    "tsc": ["CC6.1", "CC6.8", "CC7.2", "CC7.3"]
+  },
+  "agent": {
+    "id": "001",
+    "name": "server01",
+    "ip": "TARGET_IP"
+  },
+  "manager": {
+    "name": "serversoc"
+  },
+  "id": "1779288130.41883",
+  "previous_output": "2026-05-20T14:42:09.536025+00:00 Server1 sshd[6604]: Invalid user hacker from ATTACKER_IP port 56602\n2026-05-20T14:42:08.943412+00:00 Server1 sshd[6602]: Connection reset by invalid user hacker ATTACKER_IP port 56601 [preauth]\n2026-05-20T14:42:08.934648+00:00 Server1 sshd[6602]: Invalid user hacker from ATTACKER_IP port 56601\n2026-05-20T14:42:08.294506+00:00 Server1 sshd[6584]: Invalid user hacker from ATTACKER_IP port 56600\n2026-05-20T14:42:08.315456+00:00 Server1 sshd[6584]: Connection reset by invalid user hacker ATTACKER_IP port 56600 [preauth]\n2026-05-20T14:41:07.481931+00:00 Server1 sshd[6299]: Connection reset by invalid user hacker ATTACKER_IP port 56574 [preauth]\n2026-05-20T14:40:37.402656+00:00 Server1 sshd[6299]: Invalid user hacker from ATTACKER_IP port 56574",
+  "full_log": "2026-05-20T14:42:09.544967+00:00 Server1 sshd[6604]: Connection reset by invalid user hacker ATTACKER_IP port 56602 [preauth]",
+  "predecoder": {
+    "program_name": "sshd",
+    "timestamp": "2026-05-20T14:42:09.544967+00:00"
+  },
+  "decoder": {
+    "parent": "sshd",
+    "name": "sshd"
+  },
+  "data": {
+    "srcip": "ATTACKER_IP",
+    "srcport": "56602",
+    "dstuser": "hacker"
+  },
+  "location": "/var/log/auth.log"
+}

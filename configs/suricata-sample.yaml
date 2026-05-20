@@ -1,0 +1,28 @@
+# Suricata Configuration Sample (pfSense)
+# File location: /usr/local/etc/suricata/suricata_XXXXX_em0/suricata.yaml
+
+vars:
+  address-groups:
+    HOME_NET: "[YOUR_LAB_NETWORK/24]"
+    EXTERNAL_NET: "!$HOME_NET"
+
+# Syslog output for forwarding to Wazuh
+alert-syslog:
+  enabled: yes
+  identity: suricata
+  facility: local1
+  level: notice
+
+# Interface configuration
+af-packet:
+  - interface: em0
+    cluster-id: 80
+    cluster-type: cluster_flow
+    defrag: yes
+    use-mmap: yes
+    tpacket-v3: yes
+
+# Rule files
+rule-files:
+  - emerging-threats/emerging.rules
+  - snort/snort.rules
